@@ -6,7 +6,7 @@ I'm a Computer Science graduate focused on **Data Science, Machine Learning, and
   * **[Google Stock Price Prediction](https://github.com/Majeed4L9/google-stock-price-prediction):** Time series forecasting (SMA, Exponential Smoothing) vs. supervised ML models (Linear Regression, Random Forest) across 10 years of GOOGL stock data.
   * **[Gestational Diabetes Prediction](https://github.com/Majeed4L9/gestational-diabetes-prediction):** Prenatal clinical classification using SMOTE class balancing, domain feature engineering, and Soft Voting ensembles (`0.933` ROC-AUC, `93%` Recall).
   * **[Data Jobs Market Analysis](https://github.com/Majeed4L9/data-jobs-analysis):** Exploratory data analysis uncovering salary trends, remote opportunities, and top skills across global data roles.
-* 💼 **Open to:** Early-career Data Science, Data Analyst, and Machine Learning Internship opportunities.
+* 💼 **Open to:** Junior, Entry-Level, and Internship roles in Data Science, Data Analytics, and Machine Learning.
 * 📫 **Get in touch:** [rajimajeed07@gmail.com](mailto:rajimajeed07@gmail.com)
 
 ---
