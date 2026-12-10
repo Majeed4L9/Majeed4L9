@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Majeed 👋
 
-<!--
-**Majeed4L9/Majeed4L9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science graduate focused on **Data Science, Machine Learning, and Data Analytics**. I enjoy working with real-world datasets to uncover trends, build predictive models, and turn raw numbers into clear, actionable insights. I'm always eager to expand my skill set, take on new technical challenges, and learn emerging tools across the data ecosystem.
 
-Here are some ideas to get you started:
+* 📊 **Featured Portfolio Projects:**
+  * **[Google Stock Price Prediction](https://github.com/Majeed4L9/google-stock-price-prediction):** Time series forecasting (SMA, Exponential Smoothing) vs. supervised ML models (Linear Regression, Random Forest) across 10 years of GOOGL stock data.
+  * **[Gestational Diabetes Prediction](https://github.com/Majeed4L9/gestational-diabetes-prediction):** Prenatal clinical classification using SMOTE class balancing, domain feature engineering, and Soft Voting ensembles (`0.933` ROC-AUC, `93%` Recall).
+  * **[Data Jobs Market Analysis](https://github.com/Majeed4L9/data-jobs-analysis):** Exploratory data analysis uncovering salary trends, remote opportunities, and top skills across global data roles.
+* 💼 **Open to:** Early-career Data Science, Data Analyst, and Machine Learning Internship opportunities.
+* 📫 **Get in touch:** [rajimajeed07@gmail.com](mailto:rajimajeed07@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+* **Programming:** Python
+* **Data Manipulation & Analysis:** Pandas, NumPy, Statsmodels
+* **Machine Learning:** Scikit-Learn, XGBoost, Imbalanced-learn (SMOTE)
+* **Data Visualization:** Matplotlib, Seaborn
+* **Workflow & Version Control:** Jupyter Notebook, Git, GitHub
